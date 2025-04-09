@@ -1,0 +1,3 @@
+====This is the Wiki for the Canterbury Tales Project on github.====
+
+This contains our notes on each manuscript, focussing on issues concerning the original form and changes over time of each manuscript. These issues include missing/added leaves and quire/leaf reordering and the effects of these on the text of the //Tales//.
